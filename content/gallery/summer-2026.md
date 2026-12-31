@@ -1,9 +1,9 @@
 ---
 title: 'Summer 2026'
-date: 2026-12-01
+date: 2026-12-31
 draft: false
 showtoc: true
-tags: [Gallery, Leica, Zeiss, 50mm planar, 28mm elmarit, M11, Leica M11, Photowalk, Paris, London, Mandler]
+tags: [Gallery, Leica, Zeiss, 50mm planar, 28mm elmarit, Mandler, M11, Leica M11, Photowalk, Paris, London, Austria, Italy]
 cover:
     image: '/img/gallery/summer-2026/L1006604.jpg'
 ---
